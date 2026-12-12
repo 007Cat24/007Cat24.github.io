@@ -22,9 +22,10 @@ Participant in Ludum Dare and Aalto GamesNow! game jams
 
 Average grade: 1.3
 
-- Thesis: *Evaluation und Erweiterung der HPC-Benchmark Games* (Grade: 1.0)
+- Thesis: **Extension and Evaluation of the HPC Benchmark Games** (Grade: 1.0)
+    Original title: *Evaluation und Erweiterung der HPC-Benchmark Games*
 
-    I investigated multiple research questions regarding the energy efficiency of different programming languages in the context of high-performance programming.
+    I investigated multiple research questions regarding the energy efficiency of different programming languages in the context of high-performance programming. More information on the project is available [here](https://hpcbg.org).
 
 ### Undergraduate studies in biology, TU Braunschweig
 
@@ -52,6 +53,17 @@ Studies included cell biology, basic chemistry, zoology and microbiology.
 *from January 2027*
 
 New Student Responsible ("Fuksi captain")
+
+---
+
+## Talks
+1. [**HPC Benchmark Game: Status Update and Language Extensions**](https://hpcbg.org)
+
+    Max Lübke, Adrian Nirk, Bettina Schnor and Stefan Petri
+
+    Workshop on Performance and Energy Efficiency in Concurrent and Distributed Systems (PECS), co-located with Euro-Par 2026
+    
+    Pisa, August 24th 2026
 
 ---
 
