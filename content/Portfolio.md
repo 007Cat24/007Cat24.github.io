@@ -25,7 +25,7 @@ weight = 10
 ### HOW TO OPEN UP (2026)
 *also known as "Shy Robot"*
 
-![Side view of the artwork known as "HOW TO OPEN UP"](/images/HowToOpenUp.jpeg)
+![Side view of the artwork known as "HOW TO OPEN UP"](/images/howToOpenUp.JPEG)
 
 How to Open Up is an interactive artwork centred on an odd DVD player with an anxious soul of its own. Having modified its body in solitude, it is aching for human presence — but will you show it the gentleness it asks for?
 
