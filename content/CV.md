@@ -10,7 +10,7 @@ weight = 10
 
 ## Education
 
-### MSc Communications Engineering, Aalto University 
+### MSc Communications Engineering, School of Electrical Engineering, Aalto University 
 *since August 2026*
 
 Elective studies in physical computing and the philosophy of technology
@@ -31,6 +31,8 @@ Average grade: 1.3
 *October 2021 - September 2023*
 
 Average grade: 1.3
+
+Studies included cell biology, basic chemistry, zoology and microbiology.
 
 ---
 

@@ -42,9 +42,9 @@ Detailed documentation is available [here](https://physcomp.newmedia.dog/2026/ad
 ## Games
 
 ### Orpheus 0600
-![Stylised game screenshot reading "Orpheus 6060"](/images/OrpheusMain.png)
+![Stylised game screenshot reading "Orpheus 0600"](/images/OrpheusMain.png)
 
-*Orpheus 6060* is a short psychological horror game made in 72h for the Ludum Dare 60 game jam. I worked on the sound design, focusing on creating an oppressive and immersive atmosphere inspired by such classics as *Alien* (1979), *Signalis* and *Iron Lung*. 
+*Orpheus 0600* is a short psychological horror game made in 72h for the Ludum Dare 60 game jam. I worked on the sound design, focusing on creating an oppressive and immersive atmosphere inspired by such classics as *Alien* (1979), *Signalis* and *Iron Lung*. 
 
 [The sound received distinct praise from players, resulting in 16th place for audio and 6th place for mood out of all jam entries.](https://ldjam.com/events/ludum-dare/60/$436284)
 
