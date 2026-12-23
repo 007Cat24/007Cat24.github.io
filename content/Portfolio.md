@@ -79,3 +79,5 @@ I edited these trailers for games my friends made!
 
 *In Memoriam* is a narrative puzzle game about grief and trying to escape the past. This trailer was created by me for DEMO DAY LITE.
 {{< youtube x7sMYiiRbhk >}}
+
+*In Memoriam* is available for free [here](https://arda-karakoz.itch.io/in-memoriam).

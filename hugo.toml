@@ -1,6 +1,6 @@
 # Base URL used when generating links to your pages
 # Set to the URL for your site
-baseURL = "https://example.com"
+baseURL = "https://adriannirk.com"
 
 # The name of this wonderful theme ;-).
 theme = 'hugo-bearblog'
@@ -9,7 +9,7 @@ theme = 'hugo-bearblog'
 title = "Adrian Nirk"
 author = "Adrian Nirk"
 copyright = "Copyright © 2026, Adrian Nirk."
-languageCode = "en-UK"
+languageCode = "en-GB"
 
 # Generate a nice robots.txt for SEO
 enableRobotsTXT = true

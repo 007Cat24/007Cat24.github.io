@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Home on Adrian Nirk</title>
-		<link>http://localhost:1313/</link>
+		<link>https://example.com/</link>
 		<description>Recent content in Home on Adrian Nirk</description>
 		<generator>Hugo</generator>
 		<language>en-UK</language>
@@ -12,20 +12,20 @@
 			<copyright>Copyright © 2026, Adrian Nirk.</copyright>
 		
 		
-			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://example.com/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>CV</title>
-				<link>http://localhost:1313/cv/</link>
+				<link>https://example.com/cv/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/cv/</guid>
+				<guid>https://example.com/cv/</guid>
 				<description>&lt;h1 id=&#34;cv&#34;&gt;CV&lt;/h1&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;&#xA;&lt;h3 id=&#34;msc-communications-engineering-school-of-electrical-engineering-aalto-university&#34;&gt;MSc Communications Engineering, School of Electrical Engineering, Aalto University&lt;/h3&gt;&#xA;&lt;p&gt;&lt;em&gt;since August 2026&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Elective studies in physical computing and the philosophy of technology&lt;/p&gt;&#xA;&lt;p&gt;Participant in Ludum Dare and Aalto GamesNow! game jams&lt;/p&gt;&#xA;&lt;h3 id=&#34;bsc-informaticscomputational-science-university-of-potsdam&#34;&gt;BSc Informatics/Computational Science, University of Potsdam&lt;/h3&gt;&#xA;&lt;p&gt;&lt;em&gt;October 2023 - July 2026&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Average grade: 1.3&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Thesis: &lt;strong&gt;Extension and Evaluation of the HPC Benchmark Games&lt;/strong&gt; (Grade: 1.0)&#xA;Original title: &lt;em&gt;Evaluation und Erweiterung der HPC-Benchmark Games&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;I investigated multiple research questions regarding the energy efficiency of different programming languages in the context of high-performance programming. More information on the project is available &lt;a href=&#34;https://hpcbg.org&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
 				<title>Portfolio</title>
-				<link>http://localhost:1313/portfolio/</link>
+				<link>https://example.com/portfolio/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/portfolio/</guid>
-				<description>&lt;h1 id=&#34;portfolio&#34;&gt;Portfolio&lt;/h1&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;table-of-contents&#34;&gt;Table of contents&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#media-art&#34;&gt;Media art&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#how-to-open-up-2026&#34;&gt;HOW TO OPEN UP (2026)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#games&#34;&gt;Games&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#orpheus-0600&#34;&gt;Orpheus 0600&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#sakana-mangaka&#34;&gt;SAKANA MANGAKA&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#video-editing&#34;&gt;Video editing&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#bubbles-and-bill&#34;&gt;Bubbles and Bill&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/portfolio/#in-memoriam&#34;&gt;In Memoriam&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;media-art&#34;&gt;Media art&lt;/h2&gt;&#xA;&lt;h3 id=&#34;how-to-open-up-2026&#34;&gt;HOW TO OPEN UP (2026)&lt;/h3&gt;&#xA;&lt;p&gt;&lt;em&gt;also known as &amp;ldquo;Shy Robot&amp;rdquo;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/howToOpenUp.JPEG&#34; alt=&#34;Side view of the artwork known as “HOW TO OPEN UP”&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;How to Open Up is an interactive artwork centred on an odd DVD player with an anxious soul of its own. Having modified its body in solitude, it is aching for human presence — but will you show it the gentleness it asks for?&lt;/p&gt;</description>
+				<guid>https://example.com/portfolio/</guid>
+				<description>&lt;h1 id=&#34;portfolio&#34;&gt;Portfolio&lt;/h1&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;table-of-contents&#34;&gt;Table of contents&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#media-art&#34;&gt;Media art&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#how-to-open-up-2026&#34;&gt;HOW TO OPEN UP (2026)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#games&#34;&gt;Games&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#orpheus-0600&#34;&gt;Orpheus 0600&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#sakana-mangaka&#34;&gt;SAKANA MANGAKA&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#video-editing&#34;&gt;Video editing&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#bubbles-and-bill&#34;&gt;Bubbles and Bill&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/portfolio/#in-memoriam&#34;&gt;In Memoriam&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;media-art&#34;&gt;Media art&lt;/h2&gt;&#xA;&lt;h3 id=&#34;how-to-open-up-2026&#34;&gt;HOW TO OPEN UP (2026)&lt;/h3&gt;&#xA;&lt;p&gt;&lt;em&gt;also known as &amp;ldquo;Shy Robot&amp;rdquo;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://example.com/images/howToOpenUp.JPEG&#34; alt=&#34;Side view of the artwork known as “HOW TO OPEN UP”&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;How to Open Up is an interactive artwork centred on an odd DVD player with an anxious soul of its own. Having modified its body in solitude, it is aching for human presence — but will you show it the gentleness it asks for?&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
