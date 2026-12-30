@@ -53,7 +53,7 @@ The game is available [here](https://reaktori.itch.io/orpheus-0600).
 ### SAKANA MANGAKA
 ![Stylised text reading "Sakana Mangaka", with an anime-like fish next to it](/images/SakanaMangaka.png)
 
-Sakana Mangaka is a fast-paced drawing game with narrative elements created in 48 hours for the 2026 Aalto GamesNow! game jam. I created both the sound and music for this game, which features half a dozen unique tracks, mostly leaning towards indie-rock.
+Sakana Mangaka is a fast-paced drawing game with narrative elements created in 48 hours for the 2026 Aalto Games Now! game jam. I created both the sound and music for this game, which features half a dozen unique tracks, mostly leaning towards indie-rock.
 
 I also edited the trailer in the final hour of the jam:
 
@@ -69,7 +69,7 @@ I edited these trailers for games my friends made!
 
 ### Bubbles and Bill
 
-*Bubbles and Bill* is a physics-based roguelite created in three months for the Game Project I course at Aalto University. I made this trailer for DEMO DAY LITE.
+*Bubbles and Bill* is a physics-based roguelite created in three months for the Game Project I course at Aalto University. I made this trailer for DEMO DAY LITE 2026.
 
 {{< youtube PU6NVKtBDho >}}
 
@@ -77,7 +77,7 @@ I edited these trailers for games my friends made!
 
 ### In Memoriam
 
-*In Memoriam* is a narrative puzzle game about grief and trying to escape the past. This trailer was created by me for DEMO DAY LITE.
+*In Memoriam* is a narrative puzzle game about grief and trying to escape the past. This trailer was created by me for DEMO DAY LITE 2026.
 {{< youtube x7sMYiiRbhk >}}
 
 *In Memoriam* is available for free [here](https://arda-karakoz.itch.io/in-memoriam).

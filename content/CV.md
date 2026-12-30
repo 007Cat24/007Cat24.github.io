@@ -15,7 +15,7 @@ weight = 10
 
 Elective studies in physical computing and the philosophy of technology
 
-Participant in Ludum Dare and Aalto GamesNow! game jams
+Participant in Ludum Dare and Aalto Games Now! game jams
 
 ### BSc Informatics/Computational Science, University of Potsdam
 *October 2023 - July 2026*
